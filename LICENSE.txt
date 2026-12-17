@@ -1,0 +1,73 @@
+Mage Pull Tracker
+Copyright (c) 2026 Seb (Sebbucki). All rights reserved.
+
+You may download this addon and use it in your own game. Except for
+material covered by the third-party notices below, you may not copy,
+modify, redistribute, re-upload or sell it, in whole or in part, without
+written permission from the author.
+
+
+Credits and notices
+
+Mage Pull Tracker was developed by Sebbucki with AI assistance. It began
+as a personal fork of Mage Range by neshanesh. Features developed during
+that fork (nameplate markers, the hit counter, pull summaries) were later
+moved into this separate addon. Mage Range informed the range behavior.
+The range engine and minimap button were replaced for 1.0.1 using
+written requirements. Earlier development and those requirements were
+informed by reference addons, so this was not a clean-room process.
+Not affiliated with or endorsed by Mage Range's author.
+
+Other addons that shaped techniques and ideas used here:
+- LaguneXP: the XP per hour fade (30 minute time constant, so the two
+  addons agree side by side) and leveling panel layout ideas. The minimap
+  button was rewritten for 1.0.1.
+- Total Cast Counter (MIT license): showing casts left through a step
+  curve on your mana percentage.
+- RemainingCastCount: finding action buttons, and passing a hidden value
+  to a status bar.
+- KillsToLevelForever: asking for /played without printing it in chat.
+- Guidemmo's Mage AOE Guide: the idea of the Arcane Explosion icon as a
+  nameplate marker.
+
+The textures in Media\ were made for this addon: the ring and circle
+are drawn by a script, and the four marker shapes (seal, quatrefoil,
+drop, dart) come from AI-generated designs (Google Gemini and Claude).
+
+Auctionator, when installed, is read through its public API for auction
+prices; nothing from it is included.
+
+Optional libraries (LibSharedMedia, LibDataBroker, LibActionButton) and
+Blizzard art and icons are used through other addons or the game, not
+included in this download.
+
+Target distance
+
+Target distance was written for Mage Pull Tracker after reviewing
+Range.lua from MageGod by goteNzLive. Item range data is based on
+LibRangeCheck-3.0 by the WoWUIDev Community, with credit to mitch0. The
+MIT notice below applies to that material. The library itself is not
+required.
+https://github.com/WeakAuras/LibRangeCheck-3.0
+
+MIT License
+
+Copyright (c) 2023 The WoWUIDev Community
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

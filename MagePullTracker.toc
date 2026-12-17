@@ -1,0 +1,28 @@
+## Interface: 16001
+## Title: Mage Pull Tracker
+## Notes: Shows target distance, counts the enemies fighting you by Arcane Explosion range, estimates how many each AoE hit, sums up every pull, and tracks XP/h, kills and pulls to level, gold/h and casts left. /mpt
+## Author: Seb
+## X-License: All Rights Reserved
+## X-Credits: Range behavior informed by neshanesh's Mage Range. See LICENSE.txt.
+## Version: 1.1.2
+## IconTexture: Interface\Icons\ClassIcon_Mage
+## SavedVariables: MagePullTrackerDB
+## SavedVariablesPerCharacter: MagePullTrackerCharDB
+
+Core.lua
+Fonts.lua
+Range.lua
+Display.lua
+Nameplates.lua
+TargetRange.lua
+Hits.lua
+Alerts.lua
+Summary.lua
+Leveling.lua
+HUD.lua
+Gold.lua
+Casts.lua
+Widgets.lua
+Previews.lua
+Settings.lua
+Minimap.lua
